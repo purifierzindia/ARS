@@ -12,7 +12,7 @@ export const Testimonials: React.FC = () => {
     {
       name: "Priya Singh",
       location: "Gurgaon",
-      text: "Very professional service. They charged exactly ₹199 for the service visit as promised. No hidden fees.",
+      text: "Very professional service. They charged exactly ₹99 for the service visit as promised. No hidden fees.",
       rating: 5
     },
     {

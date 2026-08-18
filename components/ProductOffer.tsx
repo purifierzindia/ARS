@@ -52,13 +52,16 @@ export const ProductOffer: React.FC = () => {
                   <span className="text-lg">50%</span>
                 </div>
                  <img 
-                  src="https://i.postimg.cc/kgq1gsJJ/Copper-RO.png" 
+                  src="https://i.postimg.cc/TY6TDV7k/IMG-20260802-WA0007(1).jpg" 
                   onError={(e) => {
-                    e.currentTarget.src = "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?q=80&w=800&auto=format&fit=crop"; // Fallback to generic image
-                    e.currentTarget.onerror = null; // Prevent infinite loop
+                    if (e.currentTarget.src !== "/images/model-3.jpg") {
+                      e.currentTarget.src = "/images/model-3.jpg";
+                    } else {
+                      e.currentTarget.src = "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?q=80&w=800&auto=format&fit=crop";
+                    }
                   }}
                   alt="Pure Copper RO Water Purifier" 
-                  className="w-full h-auto rounded-lg object-contain bg-white"
+                  className="w-full h-72 rounded-lg object-contain bg-slate-900/5 p-2"
                 />
                 <div className="mt-4 text-center">
                   <p className="text-slate-500 line-through text-sm">MRP: ₹7,500</p>

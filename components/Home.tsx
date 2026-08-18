@@ -3,7 +3,7 @@ import { Header } from './Header';
 import { Hero } from './Hero';
 import { About } from './About';
 import { Services } from './Services';
-import { ProductOffer } from './ProductOffer';
+import { ROModels } from './ROModels';
 import { WhyChooseUs } from './WhyChooseUs';
 import { Testimonials } from './Testimonials';
 import { FAQ } from './FAQ';
@@ -19,7 +19,7 @@ export const Home: React.FC = () => {
         <Hero />
         <About />
         <Services />
-        <ProductOffer />
+        <ROModels />
         <WhyChooseUs />
         <Testimonials />
         <FAQ />

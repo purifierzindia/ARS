@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Phone, MessageCircle, Wrench, ShieldCheck, Clock, Award, ChevronRight } from 'lucide-react';
+import { Phone, Wrench, ShieldCheck, Clock, Award, ChevronRight } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
 import { Button } from './Button';
 
@@ -26,7 +26,7 @@ export const Hero: React.FC = () => {
             
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 mb-6 leading-tight">
               Expert RO Service <br />
-              <span className="text-blue-600">@ Just ₹199</span>
+              <span className="text-blue-600">@ Just ₹99</span>
             </h1>
             
             <p className="text-lg md:text-xl text-slate-600 mb-8 max-w-2xl mx-auto md:mx-0">
@@ -55,12 +55,15 @@ export const Hero: React.FC = () => {
                   Call Expert Now
                 </Button>
               </a>
-              <button onClick={scrollToContact} className="w-full sm:w-auto">
-                <Button variant="secondary" size="lg" fullWidth className="gap-2 bg-slate-800 hover:bg-slate-900 shadow-lg">
-                  Request Callback
-                  <ChevronRight className="w-4 h-4" />
-                </Button>
-              </button>
+              <Button
+                onClick={scrollToContact}
+                variant="outline"
+                size="lg"
+                className="w-full sm:w-auto gap-2 border-2 border-blue-600 text-blue-700 hover:bg-blue-50 font-bold shadow-md bg-white"
+              >
+                Request Callback
+                <ChevronRight className="w-4 h-4" />
+              </Button>
             </div>
             <div className="mt-4 flex items-center justify-center md:justify-start gap-2 text-sm text-slate-500">
                <span className="w-2 h-2 rounded-full bg-green-500"></span>

@@ -7,7 +7,7 @@ export const FAQ: React.FC = () => {
   const faqs = [
     {
       question: "What is the RO service visiting charge?",
-      answer: "Our standard visiting charge is just ₹199. This covers the technician's visit, full system diagnosis, and minor adjustments. If any parts (like filters or membrane) need replacement, their cost will be extra."
+      answer: "Our standard visiting charge is just ₹99. This covers the technician's visit, full system diagnosis, and minor adjustments. If any parts (like filters or membrane) need replacement, their cost will be extra."
     },
     {
       question: "How quickly can you send a technician?",

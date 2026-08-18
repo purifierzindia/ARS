@@ -8,8 +8,8 @@ export const Header: React.FC = () => {
 
   const navLinks = [
     { name: 'Home', href: '#home' },
+    { name: 'RO Models', href: '#models' },
     { name: 'Services', href: '#services' },
-    { name: 'Special Offer', href: '#offer' },
     { name: 'FAQ', href: '#faq' },
     { name: 'Contact', href: '#contact' },
   ];

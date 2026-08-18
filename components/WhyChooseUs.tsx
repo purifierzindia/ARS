@@ -17,7 +17,7 @@ export const WhyChooseUs: React.FC = () => {
     {
       icon: <Wallet className="w-6 h-6" />,
       title: "Affordable Charges",
-      desc: "Transparent pricing with no hidden costs. Service starts @ ₹199."
+      desc: "Transparent pricing with no hidden costs. Service starts @ ₹99."
     },
     {
       icon: <Wrench className="w-6 h-6" />,

@@ -18,7 +18,7 @@ export const Button: React.FC<ButtonProps> = ({
   
   const variants = {
     primary: "bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500",
-    secondary: "bg-slate-800 text-white hover:bg-slate-900 focus:ring-slate-500",
+    secondary: "bg-slate-100 text-slate-800 hover:bg-slate-200 border border-slate-300 focus:ring-slate-300",
     whatsapp: "bg-green-500 text-white hover:bg-green-600 focus:ring-green-400",
     outline: "border-2 border-blue-600 text-blue-600 hover:bg-blue-50 focus:ring-blue-500"
   };

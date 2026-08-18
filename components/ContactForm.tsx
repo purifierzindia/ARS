@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { Phone, MapPin, Mail, Send, Clock, ShieldCheck } from 'lucide-react';
+import { Phone, MapPin, Send, Clock, ShieldCheck } from 'lucide-react';
 import { CONTACT_INFO, WEB3FORMS_ACCESS_KEY } from '../constants';
 import { Button } from './Button';
 
@@ -21,11 +21,26 @@ export const ContactForm: React.FC = () => {
     : ["Delhi", "Noida", "Ghaziabad", "Gurgaon", "Faridabad"];
 
   const services = [
-    "RO Service (₹199)",
-    "New Copper RO (₹3699)",
-    "Repair / Fix Issue",
-    "Installation / Uninstallation",
-    "AMC Plan"
+    "RO Service Visit (@ ₹99)",
+    "Aroma (Black) - ₹6,499",
+    "Aroma (Pink) - ₹6,999",
+    "Swift (White) - ₹5,499",
+    "Swift (Black) - ₹5,499",
+    "Omega (White) - ₹4,499",
+    "Omega (Black) - ₹4,999",
+    "A-Star - ₹5,499",
+    "Sage (White) - ₹5,999",
+    "Sage (Black) - ₹5,999",
+    "Curvv (White) - ₹5,999",
+    "Curvv (Black) - ₹5,999",
+    "Glanza - ₹6,499",
+    "Era - ₹6,999",
+    "Innovica - ₹7,999",
+    "Genius - ₹7,499",
+    "Aqua C3 (UTC Under-Counter) - ₹8,999",
+    "RO Repair / Membrane Replacement",
+    "RO Installation / Relocation",
+    "Annual Maintenance AMC Plan"
   ];
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {

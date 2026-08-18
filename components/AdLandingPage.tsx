@@ -43,7 +43,7 @@ export const AdLandingPage: React.FC = () => {
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
                 RO Service <br/>
-                <span className="text-blue-200">@ Just ₹199</span>
+                <span className="text-blue-200">@ Just ₹99</span>
               </h1>
               
               <p className="text-blue-100 text-lg mb-8 max-w-xl">

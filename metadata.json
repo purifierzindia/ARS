@@ -1,5 +1,8 @@
 {
   "name": "Aquafresh RO Shop by FLOWLIFE RO",
   "description": "Premium RO Sales and Services in Delhi NCR by FLOWLIFE RO. Special offers on Copper RO systems and maintenance services.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
